@@ -17,10 +17,8 @@ const HomePage = () => {
         <Tab.Navigator
             initialRouteName="Home"
             screenOptions={{
-                headerShown: false
-            }}
-            tabBarOptions={{
-                activeTintColor: '#5D4DE4',
+                headerShown: false,
+                tabBarActiveTintColor: '#5D4DE4',
             }}>
             <Tab.Screen name="Friends" component={Friends}
                 options={{
