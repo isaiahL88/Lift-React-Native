@@ -3,7 +3,7 @@ import { StyleSheet, Text, View, FlatList, TouchableOpacity, Modal, Alert, TextI
 import { FIREBASE_AUTH, FIRESTORE_DB } from '../firebaseConfig';
 import { collection, setDoc, updateDoc, doc } from "firebase/firestore";
 import React, { useEffect, useState, useRef, createRef, useContext } from 'react';
-import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
+import Icon from '@expo/vector-icons/MaterialCommunityIcons';
 import DayScreen from './DayScreen';
 import { Picker } from "@react-native-picker/picker";
 
@@ -414,18 +414,15 @@ const RoutineBrowse = ({ route, navigation }) => {
 
             <Tab.Navigator
                 style={style.topTabStyle}
-                tabBarOptions={{
-                    activeTintColor: '#000000',
-                    indicatorStyle: {
+                screenOptions={{
+                    tabBarScrollEnabled: true,
+                    tabBarActiveTintColor: '#000000',
+                    tabBarIndicatorStyle: {
                         backgroundColor: '#5D4DE4',
                     },
                     tabBarLabelStyle: {
                         fontFamily: 'nunito'
                     },
-
-                }}
-                screenOptions={{
-                    tabBarScrollEnabled: true,
 
                 }}
 

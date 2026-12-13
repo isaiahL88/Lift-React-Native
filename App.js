@@ -26,21 +26,19 @@ export default function App() {
     'nunitoItalic': require('./assets/fonts/Nunito-Italic.ttf')
   });
 
+  // Subscribe to Firebase auth once and unsubscribe on unmount
+  useEffect(() => {
+    const unsubscribe = onAuthStateChanged(FIREBASE_AUTH, (user) => {
+      setUser(user ?? undefined);
+      setInitializing(false);
+    });
+    return unsubscribe;
+  }, []);
+
   if (!fontsLoaded) {
     return <ActivityIndicator size="large" />;
 
   }
-
-
-  onAuthStateChanged(FIREBASE_AUTH, (user) => {
-    if (user) {
-      const uid = user.uid;
-      if (initializing) setInitializing(false);
-      setUser(user);
-    } else {
-      if (initializing) setInitializing(false);
-    }
-  });
 
 
   const handleLogin = () => {

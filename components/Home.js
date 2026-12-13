@@ -4,7 +4,7 @@ import MyRoutines from './MyRoutines.js';
 import RoutineBrowse from './RoutineBrowse.js';
 import HomePage from './HomePage.js';
 import RoutineCreate from './RoutineCreate.js';
-import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
+import Icon from '@expo/vector-icons/MaterialCommunityIcons';
 import RoutineSetting from './RoutineSetting.js';
 import RoutinePlay from './RoutinePlay.js'
 

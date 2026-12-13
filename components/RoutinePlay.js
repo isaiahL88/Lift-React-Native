@@ -63,24 +63,21 @@ const RoutinePlay = ({ route, navigation }) => {
     }, [routine])
     return (
         //This Context provider allows all the PlayScreens to update the routine log as exercises are performed
-        <Context.Provider valye={{ rL: [routineLog, setroutineLog] }}>
+        <Context.Provider value={{ rL: [routineLog, setroutineLog] }}>
             <View style={style.textBox}>
                 <Text>:</Text>
             </View>
             <Tab.Navigator
                 style={style.topTabStyle}
-                tabBarOptions={{
-                    activeTintColor: '#000000',
-                    indicatorStyle: {
+                screenOptions={{
+                    tabBarScrollEnabled: true,
+                    tabBarActiveTintColor: '#000000',
+                    tabBarIndicatorStyle: {
                         backgroundColor: '#5D4DE4',
                     },
                     tabBarLabelStyle: {
                         fontFamily: 'nunito'
                     },
-
-                }}
-                screenOptions={{
-                    tabBarScrollEnabled: true,
 
                 }}
             >

@@ -6,7 +6,7 @@ import { Picker } from "@react-native-picker/picker";
 import dismissKeyb from 'react-native-dismiss-keyboard';
 import AntDesign from '@expo/vector-icons/AntDesign';
 import { Context } from './RoutineBrowse';
-import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
+import Icon from '@expo/vector-icons/MaterialCommunityIcons';
 import { useIsFocused } from '@react-navigation/native';
 
 
